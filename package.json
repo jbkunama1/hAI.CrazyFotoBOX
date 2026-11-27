@@ -1,0 +1,38 @@
+{
+  "name": "crazy-pfs-fotobox",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "vite build",
+    "start": "node server.ts",
+    "lint": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/express": "^5.0.6",
+    "auto-zustand-selectors-hook": "latest",
+    "clsx": "latest",
+    "express": "^5.3.0",
+    "gifenc": "latest",
+    "immer": "latest",
+    "jszip": "^3.10.1",
+    "lodash.shuffle": "latest",
+    "lucide-react": "^1.82.0",
+    "p-limit": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "zustand": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
